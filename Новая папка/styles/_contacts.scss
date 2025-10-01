@@ -1,0 +1,54 @@
+.contacts {
+    background-color: #1E212C;
+    padding: 80px;
+    font-size: 12px;
+    .col1 {
+        svg {
+            margin-bottom: 25px;
+        }
+        p {
+            margin-bottom: 25px;
+        }
+        .icon {
+            margin-right: 16px;
+        }
+    }
+    .form-control {
+        border: 1px solid rgba(255, 255, 255, .13);
+        border-radius: 4px;
+        background-color: rgba(255, 255, 255, .1);
+        width: 100%;
+        color: white;
+    }
+    p {
+        opacity: 60%;
+    }
+    ul li{
+        margin-bottom: 10px;
+        list-style-type: none;
+        a{
+            opacity: 60%;
+            outline: none;
+            text-decoration: none;
+            color: white;
+        }
+    }
+    hr {
+        margin-top: 50px;
+        margin-bottom: 36px;
+    }
+    .rowimg {
+        .col-1 {
+            margin-right: 6px;
+        }
+        img{
+            width: 100px;
+            height: 28px;
+            
+        }
+    }
+}
+.li-main {
+            font-size: 16px;
+            
+        }

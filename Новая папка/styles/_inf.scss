@@ -1,0 +1,41 @@
+.inf{
+        position: relative;
+        margin: 100px 52px;
+        background-image: url('shape.png');
+        background-repeat: no-repeat;
+        background-size: 70%;
+        z-index: -1;
+    .container {
+        .col1{
+            h1{
+                color: black;
+            }
+            p{
+                margin: 40px 0 48px 0;
+                color: #787A80;
+            }
+        }
+        .col2 {
+            width: 705px;
+            height: 560px;
+            object-fit: cover;
+        }
+        img{
+            
+            display: block;
+            max-width: 100%;
+            
+        }
+        .button {
+        background-color: #7772F1;
+        border: 2px solid #7772f1;
+        border-radius: 4px;
+        display: flex;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        width: 161px;
+        height: 44px;
+        }
+    }
+}
